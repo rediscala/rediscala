@@ -112,4 +112,4 @@ runDockerTests := Def.taskDyn {
 standardSettings
 scalaVersion := "3.9.0"
 
-ThisBuild / scalafixDependencies += "com.github.xuwei-k" %% "scalafix-rules" % "0.6.31"
+ThisBuild / scalafixDependencies += "com.github.xuwei-k" %% "scalafix-rules" % "0.6.32"
